@@ -852,3 +852,18 @@ a.area-card:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px
 @media (max-width: 900px) {
   .hero > .container:last-child { text-align: left; }
 }
+
+/* 12% marked-up cost table badges */
+.cost-table td.est-col { font-weight: 700; color: var(--brand-dark); white-space: nowrap; }
+.src-tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 7px;
+  border-radius: 3px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: .75rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
