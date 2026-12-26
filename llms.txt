@@ -1,0 +1,29 @@
+# Topeka Well Drilling
+> Independent quote and referral service for well drilling in Topeka, Kansas (Shawnee County & Kaw River Valley). Not a contractor.
+
+## Disclosure
+Topeka Well Drilling forwards homeowner and property-owner quote requests to independent local providers who perform the work and set their own prices. Phone: Phone line coming soon. Email: 9mzk53z1@mail.grokbot.com.
+
+## Services
+- [Residential well drilling](https://flaminis.github.io/topekawelldrilling/services/residential-well-drilling/): New drilled domestic wells for homes, barndominiums, and rural acreage near Topeka.
+- [Well pump replacement](https://flaminis.github.io/topekawelldrilling/services/well-pump-replacement/): Submersible pumps, jet pumps, pressure tanks, switches, and drop pipe.
+- [Irrigation & livestock wells](https://flaminis.github.io/topekawelldrilling/services/irrigation-and-ag-wells/): High-output wells for lawns, gardens, pastures, and rural agricultural use.
+- [Well repair & deepening](https://flaminis.github.io/topekawelldrilling/services/well-repair-and-deepening/): Low yield, sand/silt pumping, screen cleaning, and well deepening.
+- [Well water testing](https://flaminis.github.io/topekawelldrilling/services/well-water-testing/): Testing coordination for bacteria, nitrates, hardness, iron, and total dissolved solids.
+- [Well plugging & abandonment](https://flaminis.github.io/topekawelldrilling/services/well-plugging-and-decommissioning/): Proper sealing and plugging of unused or collapsed water wells.
+
+## Service Areas
+- [Topeka](https://flaminis.github.io/topekawelldrilling/areas/topeka/): Shawnee County perimeter & rural lots
+- [Tecumseh](https://flaminis.github.io/topekawelldrilling/areas/tecumseh/): East of Topeka along the Kaw River
+- [Auburn](https://flaminis.github.io/topekawelldrilling/areas/auburn/): SW Shawnee County rural estates
+- [Silver Lake](https://flaminis.github.io/topekawelldrilling/areas/silver-lake/): West along US-24 valley
+- [Meriden](https://flaminis.github.io/topekawelldrilling/areas/meriden/): North toward Jefferson County
+- [Berryton](https://flaminis.github.io/topekawelldrilling/areas/berryton/): South Shawnee County
+- [Rossville](https://flaminis.github.io/topekawelldrilling/areas/rossville/): Western Kaw Valley
+- [Hoyt](https://flaminis.github.io/topekawelldrilling/areas/hoyt/): North along US-75
+
+## Key Pages
+- [Cost Guide](https://flaminis.github.io/topekawelldrilling/costs/)
+- [FAQ](https://flaminis.github.io/topekawelldrilling/faq/)
+- [Request Quotes](https://flaminis.github.io/topekawelldrilling/quote/)
+- [About & Photo Credits](https://flaminis.github.io/topekawelldrilling/about/)
